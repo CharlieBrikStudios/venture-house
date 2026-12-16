@@ -5,10 +5,10 @@
 // Built in the sheet frame (local x = s along Cross Street, z = t back from it), inside the model's transform.
 import * as THREE from 'three';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
-import { CUT } from './materials.js?v=1797490000';
-import { plankTexture, weaveTexture, tileTexture, finishUV } from './finishes.js?v=1797490000';
-import { Kit, sofa, bed, bedside, kitchen, chair, diningTable, coffeeTable, rug } from './furniture.js?v=1797490000';
-import { VH_LEVELS } from './vh_data.js?v=1797490000';
+import { CUT } from './materials.js?v=1797500000';
+import { plankTexture, weaveTexture, tileTexture, finishUV } from './finishes.js?v=1797500000';
+import { Kit, sofa, bed, bedside, kitchen, chair, diningTable, coffeeTable, rug } from './furniture.js?v=1797500000';
+import { VH_LEVELS } from './vh_data.js?v=1797500000';
 
 let MATS = null;
 function mats() {
