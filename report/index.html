@@ -379,9 +379,9 @@ footer{padding:40px 0 60px;font-size:12px;color:var(--ink3)}
   <p class="body reveal">This is a character conversion, not another new build: restored red brick, a slate roof, tall mill windows and top-floor homes under the roof. It goes to our private list in the week of 22 February 2027, before the public launch. The best apartments always go first, so book a 3D video tour and choose yours early.</p>
   <div class="strip reveal" style="margin-top:44px">
     <div><span class="mono">Homes</span><b>30</b><small>19 one beds and 11 two beds</small></div>
-    <div><span class="mono">Priced from</span><b>Launch</b><small>prices go to the private list first</small></div>
+    <div><span class="mono">Priced from</span><b data-price="152500">£152,500</b><small>one bed, ground floor</small></div>
     <div><span class="mono">To Manchester</span><b>22 min</b><small>fastest train to Piccadilly</small></div>
-    <div><span class="mono">Example yield</span><b id="s-yield">6.5%</b><small id="s-yield-n">gross, guide for a one bed</small></div>
+    <div><span class="mono">Example yield</span><b id="s-yield">6.5%</b><small id="s-yield-n">gross, one bed at £157,500</small></div>
     <div><span class="mono">Parking</span><b>20</b><small>spaces on site</small></div>
   </div>
   <ol class="reasons reveal">
@@ -1939,11 +1939,11 @@ footer{padding:40px 0 60px;font-size:12px;color:var(--ink3)}
    </div>
    <div class="reveal">
     <span class="kick">Price per home, SK11</span>
-    <p class="lead" style="font-size:26px;margin-top:10px">A Venture House one bed costs <i>well under</i> the local average home.</p>
+    <p class="lead" style="font-size:26px;margin-top:10px">A Venture House one bed costs about <i>half the local average</i> home.</p>
     <div class="bars">
      <div class="bar"><span>SK11 average, all homes</span><div class="t"><i style="width:100%"></i></div><b>£299k</b></div>
      <div class="bar"><span>SK11 terraced house</span><div class="t"><i style="width:76%"></i></div><b>£227k</b></div>
-     <div class="bar hi"><span>Venture House one bed</span><div class="t"><i style="width:55%"></i></div><b>well under</b></div>
+     <div class="bar hi"><span>Venture House one bed</span><div class="t"><i style="width:53%"></i></div><b data-price="157500">£158k</b></div>
     </div>
     <p class="src">Source: <a href="https://www.rightmove.co.uk/house-prices/SK11.html" target="_blank" rel="noopener">Rightmove sold prices, SK11, year to October 2026</a>. Venture House: typical one bed.</p>
    </div>
@@ -1963,7 +1963,7 @@ footer{padding:40px 0 60px;font-size:12px;color:var(--ink3)}
 <div id="numbers">
   <div class="two">
    <div class="ledger reveal">
-    <div class="hd"><div><span class="kick">Example one bed</span><br><b id="ex-title">Apartment 4, 519 sq ft</b></div><b id="ex-price">At launch</b></div>
+    <div class="hd"><div><span class="kick">Example one bed</span><br><b id="ex-title">Apartment 4, 519 sq ft</b></div><b id="ex-price" data-price="157500">£157,500</b></div>
     <table id="ex-month"></table>
    </div>
    <div class="ledger reveal">
@@ -2081,12 +2081,12 @@ footer{padding:40px 0 60px;font-size:12px;color:var(--ink3)}
 <script>
 (() => {
 // ----- settings -----
-const SHOW_PRICES = false;   // false hides every price (and the worked example's price-based figures say "at launch")
+const SHOW_PRICES = true;   // false hides every price (and the worked example's price-based figures say "at launch")
 const RENT = { 1: 850, 2: 1100 };   // draft rent guide (Macclesfield asking rents, Nov 2026), until the final forecast
 const SC_PSF = 2.0, MGMT = 0.10, LEGAL = 1900, ADMIN = 500, RENT_G = 0.03;
 const WA = '447353164480';
 // unit, floor, beds, sq ft, asking (BRIK fee structure, SJS, Sep 2026)
-const U = [[1,0,1,648,0],[2,0,1,544,0],[3,0,2,882,0],[4,0,1,519,0],[5,0,1,438,0],[6,0,1,509,0],[7,0,1,582,0],[8,1,1,646,0],[9,1,1,599,0],[10,1,2,944,0],[11,1,1,533,0],[12,1,2,878,0],[13,1,1,632,0],[14,1,2,695,0],[15,2,2,784,0],[16,2,1,586,0],[17,2,2,944,0],[18,2,1,533,0],[19,2,2,878,0],[20,2,1,632,0],[21,2,2,695,0],[22,2,1,526,0],[23,3,1,579,0],[24,3,1,526,0],[25,3,1,586,0],[26,3,2,881,0],[27,3,1,533,0],[28,3,2,878,0],[29,3,1,632,0],[30,3,2,695,0]].map(([n,f,b,s,p]) => ({ n, f, b, s, p }));
+const U = [[1,0,1,648,162500],[2,0,1,544,157500],[3,0,2,882,257500],[4,0,1,519,157500],[5,0,1,438,152500],[6,0,1,509,155000],[7,0,1,582,160000],[8,1,1,646,162500],[9,1,1,599,160000],[10,1,2,944,262500],[11,1,1,533,157500],[12,1,2,878,257500],[13,1,1,632,162500],[14,1,2,695,242500],[15,2,2,784,250000],[16,2,1,586,160000],[17,2,2,944,262500],[18,2,1,533,157500],[19,2,2,878,257500],[20,2,1,632,162500],[21,2,2,695,242500],[22,2,1,526,157500],[23,3,1,579,160000],[24,3,1,526,157500],[25,3,1,586,160000],[26,3,2,881,257500],[27,3,1,533,157500],[28,3,2,878,257500],[29,3,1,632,162500],[30,3,2,695,242500]].map(([n,f,b,s,p]) => ({ n, f, b, s, p }));
 const FLOORS = ['Ground floor', 'First floor', 'Second floor', 'Third floor'];
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const gbp = (v, d = 0) => '£' + v.toLocaleString('en-GB', { minimumFractionDigits: d, maximumFractionDigits: d });
