@@ -379,7 +379,7 @@ footer{padding:40px 0 60px;font-size:12px;color:var(--ink3)}
   <p class="body reveal">This is a character conversion, not another new build: restored red brick, a slate roof, tall mill windows and top-floor homes under the roof. It goes to our private list in the week of 22 February 2027, before the public launch. The best apartments always go first, so book a 3D video tour and choose yours early.</p>
   <div class="strip reveal" style="margin-top:44px">
     <div><span class="mono">Homes</span><b>30</b><small>19 one beds and 11 two beds</small></div>
-    <div><span class="mono">Priced from</span><b data-price="152500">£152,500</b><small>one bed, ground floor</small></div>
+    <div><span class="mono">Example one bed</span><b data-price="157500">£157,500</b><small>519 sq ft</small></div>
     <div><span class="mono">To Manchester</span><b>22 min</b><small>fastest train to Piccadilly</small></div>
     <div><span class="mono">Example yield</span><b id="s-yield">6.5%</b><small id="s-yield-n">gross, one bed at £157,500</small></div>
     <div><span class="mono">Parking</span><b>20</b><small>spaces on site</small></div>
@@ -389,7 +389,7 @@ footer{padding:40px 0 60px;font-size:12px;color:var(--ink3)}
    <li><div><b>A town on the line.</b><span>West Coast Main Line: Manchester in 22 minutes, London direct.</span></div></li>
    <li><div><b>Independent and in demand.</b><span>Chestergate, the Picturedrome and the Treacle Market.</span></div></li>
    <li><div><b>Big employers on the doorstep.</b><span>AstraZeneca is putting £100m into its Macclesfield site.</span></div></li>
-   <li><div><b>An entry price that works.</b><span>One beds priced well below the local average of about £300,000.</span></div></li>
+   <li><div><b>An entry price that works.</b><span>Our example one bed is about half the local average home price.</span></div></li>
    <li><div><b>Choose first.</b><span>Private launch W/C 22 February. Reserve on a 3D video tour.</span></div></li>
   </ol>
  </div>
@@ -1959,7 +1959,7 @@ footer{padding:40px 0 60px;font-size:12px;color:var(--ink3)}
 <!-- 06 -->
 <section class="ch" id="returns" data-t="Returns">
  <div class="wrap">
-  <div class="chead"><div class="no">Chapter<b>06</b></div><div><h2>The <i>returns</i></h2><p>Worked through on a typical one bed, then yours to try on any apartment.</p></div></div>
+  <div class="chead"><div class="no">Chapter<b>06</b></div><div><h2>The <i>returns</i></h2><p>Worked through on an example one bed, with a calculator to try your own assumptions.</p></div></div>
 <div id="numbers">
   <div class="two">
    <div class="ledger reveal">
@@ -1975,10 +1975,10 @@ footer{padding:40px 0 60px;font-size:12px;color:var(--ink3)}
 
   <div class="warp" aria-hidden="true"></div>
   <span class="kick">Run your own numbers</span>
-  <h3 style="font-size:40px;margin:10px 0 26px">Pick an apartment. <i style="color:var(--mul)">Move the threads.</i></h3>
+  <h3 style="font-size:40px;margin:10px 0 26px">Change the rent, the mortgage and the growth. <i style="color:var(--mul)">Move the threads.</i></h3>
   <div class="calc reveal" id="calc">
    <div class="in">
-    <label>Apartment<select id="c-apt"></select></label>
+    <label>Apartment<select id="c-apt" disabled></select></label>
     <label><span class="lrow">Monthly rent <output id="o-rent"></output></span><input type="range" id="c-rent" min="600" max="1600" step="25"></label>
     <label>How you buy<div class="seg" id="c-ltv"><button type="button" data-v="75" aria-pressed="true">75% mortgage</button><button type="button" data-v="60" aria-pressed="false">60% mortgage</button><button type="button" data-v="0" aria-pressed="false">Cash</button></div></label>
     <label><span class="lrow">Mortgage rate <output id="o-rate"></output></span><input type="range" id="c-rate" min="3" max="6.5" step="0.1" value="4"></label>
@@ -1995,21 +1995,21 @@ footer{padding:40px 0 60px;font-size:12px;color:var(--ink3)}
    </div>
   </div>
  </div>
-  <div id="nonum" class="close reveal" hidden><div><span class="mono" style="color:var(--gold)">Prices and returns</span><h3 style="margin-top:14px">The full numbers, <i>at the private launch.</i></h3><p>Prices, the rent forecast and the worked returns for every apartment go to our private list first, in the week of 22 February 2027. Book a 3D video tour and Charlie will take you through them.</p></div><div class="acts"><a class="btn gold" data-wa="tour" href="#">Book a 3D video tour</a><a class="btn ghost" data-wa="q" href="#">WhatsApp Charlie</a></div></div>
  </div>
 </section>
 
 <!-- 07 -->
 <section class="ch" id="choose" data-t="Choose your apartment">
  <div class="wrap">
-  <div class="chead"><div class="no">Chapter<b>07</b></div><div><h2>Choose your <i>apartment</i></h2><p>Every home, floor by floor. Tap one to see it in the 3D model.</p></div></div>
-  <div style="display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:center">
-   <div class="floors" id="floors"></div>
-   <div class="bedf" id="bedf"><button type="button" data-b="0" aria-pressed="true">All</button><button type="button" data-b="1" aria-pressed="false">One bed</button><button type="button" data-b="2" aria-pressed="false">Two bed</button></div>
+  <div class="chead"><div class="no">Chapter<b>07</b></div><div><h2>Choose your <i>apartment</i></h2><p>Live on a video call, on our 3D model of the finished building.</p></div></div>
+  <div class="close reveal">
+   <div><span class="mono" style="color:var(--gold)">3D video tour · 30 minutes</span><h3 style="margin-top:14px">See it in 3D, <i>then choose yours.</i></h3><p>Jump on a short video call and I'll take you round our 3D model of the mill: every floor, the apartments still available, and the views from each. At a time that suits you. No obligation.</p></div>
+   <div class="acts"><a class="btn gold" data-wa="tour" href="#">Book a 3D video tour</a><a class="btn ghost" data-wa="q" href="#">WhatsApp me</a></div>
   </div>
-  <div class="aptgrid">
-   <div class="plan reveal"><img id="planimg" src="../assets/plans/vh_floor_0.jpg" alt="Ground floor plan"></div>
-   <div><div class="apts" id="apts"></div><p class="legend" id="legend"></p></div>
+  <div style="margin-top:50px" class="reveal"><span class="kick">The floors</span><h3 style="font-size:36px;margin:8px 0 20px">Four floors, <i style="color:var(--mul)">thirty homes.</i></h3>
+   <div class="floors" id="floors"></div>
+   <div class="plan" style="position:static"><img id="planimg" src="../assets/plans/vh_floor_0.jpg" alt="Ground floor plan"></div>
+   <p class="legend">Plans are from the planning drawings and may change.</p>
   </div>
  </div>
 </section>
@@ -2086,7 +2086,7 @@ const RENT = { 1: 850, 2: 1100 };   // draft rent guide (Macclesfield asking ren
 const SC_PSF = 2.0, MGMT = 0.10, LEGAL = 1900, ADMIN = 500, RENT_G = 0.03;
 const WA = '447353164480';
 // unit, floor, beds, sq ft, asking (BRIK fee structure, SJS, Sep 2026)
-const U = [[1,0,1,648,162500],[2,0,1,544,157500],[3,0,2,882,257500],[4,0,1,519,157500],[5,0,1,438,152500],[6,0,1,509,155000],[7,0,1,582,160000],[8,1,1,646,162500],[9,1,1,599,160000],[10,1,2,944,262500],[11,1,1,533,157500],[12,1,2,878,257500],[13,1,1,632,162500],[14,1,2,695,242500],[15,2,2,784,250000],[16,2,1,586,160000],[17,2,2,944,262500],[18,2,1,533,157500],[19,2,2,878,257500],[20,2,1,632,162500],[21,2,2,695,242500],[22,2,1,526,157500],[23,3,1,579,160000],[24,3,1,526,157500],[25,3,1,586,160000],[26,3,2,881,257500],[27,3,1,533,157500],[28,3,2,878,257500],[29,3,1,632,162500],[30,3,2,695,242500]].map(([n,f,b,s,p]) => ({ n, f, b, s, p }));
+const U = [[1,0,1,648,0],[2,0,1,544,0],[3,0,2,882,0],[4,0,1,519,157500],[5,0,1,438,0],[6,0,1,509,0],[7,0,1,582,0],[8,1,1,646,0],[9,1,1,599,0],[10,1,2,944,0],[11,1,1,533,0],[12,1,2,878,0],[13,1,1,632,0],[14,1,2,695,0],[15,2,2,784,0],[16,2,1,586,0],[17,2,2,944,0],[18,2,1,533,0],[19,2,2,878,0],[20,2,1,632,0],[21,2,2,695,0],[22,2,1,526,0],[23,3,1,579,0],[24,3,1,526,0],[25,3,1,586,0],[26,3,2,881,0],[27,3,1,533,0],[28,3,2,878,0],[29,3,1,632,0],[30,3,2,695,0]].map(([n,f,b,s,p]) => ({ n, f, b, s, p }));
 const FLOORS = ['Ground floor', 'First floor', 'Second floor', 'Third floor'];
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const gbp = (v, d = 0) => '£' + v.toLocaleString('en-GB', { minimumFractionDigits: d, maximumFractionDigits: d });
@@ -2132,7 +2132,6 @@ function model(u, rent, ltv, rate, g) {
   const val = u.p * Math.pow(1 + g / 100, 5), tot = (val - u.p) + rentSum;
   return { loan, mort, sc, mg, net, stamp, cash, val, tot, roi: tot / cash / 5 * 100, yld: rent * 12 / u.p * 100 };
 }
-if (!SHOW_PRICES) { $('#numbers').remove(); $('#nonum').hidden = false; }
 const ex = U.find(u => u.n === 4), exR = RENT[1], e = model(ex, exR, 75, 4.0, 3);
 if (SHOW_PRICES) {
 if (SHOW_PRICES) $('#s-yield').textContent = e.yld.toFixed(1) + '%';
@@ -2153,7 +2152,7 @@ $('#ex-cash').innerHTML = `
 
 // calculator
 const cA = $('#c-apt'), cR = $('#c-rent'), cRate = $('#c-rate'), cG = $('#c-g');
-U.forEach(u => cA.insertAdjacentHTML('beforeend', `<option value="${u.n}">Apartment ${u.n} · ${u.b} bed · ${u.s} sq ft${SHOW_PRICES ? ' · ' + gbp(u.p) : ''}</option>`));
+U.filter(u => u.p).forEach(u => cA.insertAdjacentHTML('beforeend', `<option value="${u.n}">Example one bed · ${u.s} sq ft · ${gbp(u.p)}</option>`));
 cA.value = 4; cR.value = RENT[1];
 let ltv = 75;
 $$('#c-ltv button').forEach(b => b.onclick = () => { ltv = +b.dataset.v; $$('#c-ltv button').forEach(x => x.setAttribute('aria-pressed', x === b)); calc(); });
@@ -2173,24 +2172,10 @@ function calc() {
 calc();
 }
 
-// ----- apartments -----
-let fl = 0, beds = 0;
+// ----- floor plans -----
 const floorsEl = $('#floors');
 FLOORS.forEach((f, i) => floorsEl.insertAdjacentHTML('beforeend', `<button type="button" data-f="${i}" aria-pressed="${i === 0}">${f}</button>`));
-$$('#floors button').forEach(b => b.onclick = () => { fl = +b.dataset.f; $$('#floors button').forEach(x => x.setAttribute('aria-pressed', x === b)); list(); });
-$$('#bedf button').forEach(b => b.onclick = () => { beds = +b.dataset.b; $$('#bedf button').forEach(x => x.setAttribute('aria-pressed', x === b)); list(); });
-function list() {
-  $('#planimg').src = `../assets/plans/vh_floor_${fl}.jpg`; $('#planimg').alt = FLOORS[fl] + ' plan';
-  const us = U.filter(u => u.f === fl && (!beds || u.b === beds));
-  $('#apts').innerHTML = us.map(u => {
-    const r = RENT[u.b], y = (r * 12 / u.p * 100).toFixed(1);
-    return `<a class="apt" href="../#plot-${u.n}" target="_blank" rel="noopener"><span class="n"><small>APT</small>${u.n}</span>
-      <div><b>${u.b === 1 ? 'One' : 'Two'} bedroom${fl === 3 ? ', top floor' : ''}</b><span class="meta">${u.s} sq ft · ${Math.round(u.s * 0.0929)} m² · rent guide ${gbp(r)} pcm</span></div>
-      <div class="pr">${SHOW_PRICES ? `<b>${gbp(u.p)}</b><br><span>${y}% gross</span>` : '<b>Price at launch</b>'}<br><span class="go">See in 3D →</span></div></a>`;
-  }).join('') || '<p class="legend">No apartments of that type on this floor.</p>';
-  $('#legend').textContent = `${us.length} of ${U.filter(u => u.f === fl).length} apartments on the ${FLOORS[fl].toLowerCase()}. Plans are from the planning drawings and may change.`;
-}
-list();
+$$('#floors button').forEach(b => b.onclick = () => { const fl = +b.dataset.f; $$('#floors button').forEach(x => x.setAttribute('aria-pressed', x === b)); $('#planimg').src = `../assets/plans/vh_floor_${fl}.jpg`; $('#planimg').alt = FLOORS[fl] + ' plan'; });
 if (!SHOW_PRICES) {
   $$('[data-price]').forEach(el => el.textContent = 'At launch');
   $('#s-yield-n').textContent = 'gross, typical one bed';
